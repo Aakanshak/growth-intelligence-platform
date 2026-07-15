@@ -1,6 +1,11 @@
 # Growth & Retention Intelligence Platform
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://python.org) [![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io) [![DuckDB](https://img.shields.io/badge/DuckDB-SQL-FFF000?logo=duckdb&logoColor=black)](https://duckdb.org) [![Plotly](https://img.shields.io/badge/Plotly-interactive-3F4F75?logo=plotly&logoColor=white)](https://plotly.com)
+## Live application
+
+**Streamlit dashboard:** https://growth-intelligence-platform.streamlit.app/
+
+**GitHub repository:**https://github.com/Aakanshak/growth-intelligence-platform
 
 ## The story
 
